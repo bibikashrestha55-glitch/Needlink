@@ -1,0 +1,25 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "this is for needlink fyp",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bibikashrestha55-glitch/Needlink.git"
+  },
+  "keywords": [
+    "needlink"
+  ],
+  "author": "bibika",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bibikashrestha55-glitch/Needlink/issues"
+  },
+  "homepage": "https://github.com/bibikashrestha55-glitch/Needlink#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
