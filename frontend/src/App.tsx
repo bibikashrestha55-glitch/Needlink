@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import "./App.css";
 
 function App() {
   const [status, setStatus] = useState("checking backend...");
@@ -8,13 +7,20 @@ function App() {
     fetch("http://localhost:4000/api/health")
       .then((res) => res.json())
       .then((data) => setStatus(data.message))
-      .catch(() => setStatus("could not reach backend — is the server running?"));
+      .catch(() =>
+        setStatus("could not reach backend — is the server running?"),
+      );
   }, []);
 
   return (
-    <div style={{ padding: "2rem", fontFamily: "sans-serif" }}>
-      <h1>NeedLink</h1>
-      <p>Backend status: {status}</p>
+    <div className="min-h-screen bg-gray-50 flex items-center justify-center p-8">
+      <div className="bg-white rounded-xl shadow-md p-8 max-w-md w-full text-center">
+        <h1 className="text-3xl font-bold text-gray-900 mb-2">NeedLink</h1>
+        <p className="text-gray-600">
+          Backend status:{" "}
+          <span className="font-medium text-gray-900">{status}</span>
+        </p>
+      </div>
     </div>
   );
 }
