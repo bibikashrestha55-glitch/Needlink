@@ -17,11 +17,13 @@ app.get("/api/health", (req, res) => {
 
 app.get("/api/db-check", async (req, res) => {
   try {
-    const userCount = await prisma.user.count();
+    const userCount = await prisma.users.count();
     res.json({ status: "connected", userCount });
   } catch (err) {
     console.error(err);
-    res.status(500).json({ status: "error", message: "Could not reach the database" });
+    res
+      .status(500)
+      .json({ status: "error", message: "Could not reach the database" });
   }
 });
 
